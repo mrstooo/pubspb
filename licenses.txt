@@ -1,0 +1,46 @@
+Карта: © участники OpenStreetMap, ODbL, https://www.openstreetmap.org/copyright
+Материалы и небо: Poly Haven, CC0
+Движок: three.js, MIT, © three.js authors
+Прохожие: Microsoft Rocketbox Avatar Library, MIT, © Microsoft Corporation, https://github.com/microsoft/Microsoft-Rocketbox (модели уменьшены, позы посчитаны заранее)
+Онлайн: Trystero, MIT, © Dan Motzenbecker, https://github.com/dmotz/trystero; noble-*, MIT, © Paul Miller
+
+Машины (Sketchfab, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/; модели изменены: облегчены):
+- Kiri '10 - Low poly model, DanielZhabotinsky, https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6
+- Lowpoly Generic SUV, mk2design, https://sketchfab.com/3d-models/edc994ad28ed438cb365c0e0389ac177
+- Renault Logan 2004, goooddenis, https://sketchfab.com/3d-models/e4f9463f6e004b90bb977d12f6375b9c
+- BMW Serie 1 2010, Max-7215, https://sketchfab.com/3d-models/757bc6c49d894ece85a6950c0a7fbb67
+- Generic passenger car pack, comrade1280, https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5
+- Daewoo - Nexia\Cielo, vsevolod_smoki, https://sketchfab.com/3d-models/90006f59fd594d2b95f1469f651491f1
+- VAZ-2104 FREE, vsevolod_smoki, https://sketchfab.com/3d-models/ba563a31b4754a66a5f0e7f893145922
+
+Жигули и Лады: любительские модели для GTA San Andreas, права у их авторов, для игры облегчены и перекрашены. Игра бесплатная и некоммерческая; если вы автор и против, напишите, уберём.
+- ВАЗ-2101 «Копейка»: Viking, ED
+- ВАЗ-2102 «Двойка»: GAMERUSZONE
+- ВАЗ-2103 «Тройка»: Nignt Grimes
+- ВАЗ-2104 «Четвёрка»: Vint
+- ВАЗ-2105 «Пятёрка»: Vint and Vankir
+- ВАЗ-2106 «Шестёрка»: DK(Rus)
+- ВАЗ-2107 «Семёрка»: Dragon377
+- ВАЗ-2108 «Восьмёрка»: автор не указан
+- ВАЗ-2109 «Девятка»: maximka_orlov
+- ВАЗ-21099: Denmm2, Lexan, Ghostbuster
+- ВАЗ-2110 «Десятка»: автор не указан
+- ВАЗ-2111: 71rusteam
+- ВАЗ-2112 «Двенашка»: AntonkiN
+- ВАЗ-2113: StShamil
+- ВАЗ-2114: Grif
+- ВАЗ-2115 «Пятнашка»: Grif
+- ВАЗ-2121 «Нива»: Mafioznik
+- Лада Приора (2170): Spirit78
+- Лада Калина (1118): Vovan
+
+Музыка в барах: LELON
+Синтез речи: Piper
+
+MIT License (three.js, Microsoft Rocketbox, Trystero, noble)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
